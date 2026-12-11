@@ -19,7 +19,7 @@
      ---------------------------------------------------------- */
   var CONFIG = {
     email: "aizenfordremo@gmail.com",
-    github: "https://github.com/aizenremo",
+    github: "https://github.com/coder3dworm",
     linkedin: "https://www.linkedin.com/in/aizenfordremo"
   };
 
